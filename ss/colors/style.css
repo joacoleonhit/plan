@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+header {
+  background-color: #1f2937;
+  color: #f8fafc;
+  padding: 1rem;
+  text-align: center;
+  
+}
+
+header nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: var(--primary-color);
+}
+
+
+.boxsection{
+  background-color: #242323;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap; /*Los hijos intentan mantenerse en una sola línea aunque se compriman.Los hijos intentan mantenerse en una sola línea aunque se compriman.*/
+}
+
+.boxsection article {
+  flex: 1;
+  background-color: #f1f5f9;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 2px solid var(--primary-color);
+}.boxsection article:hover {
+ transform: scale(1.2);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+
+}
+
+
+#plan-summary {
+  transition: all 0.3s ease;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+main section {
+  margin-bottom: 4rem;
+ 
+}:not(:last-child) {
+  margin-bottom: 4rem;
+ 
+}/*Aplicar el margen solo a las sections que no sean la última.*/
+
+article h3 {
+  
+  padding: 1rem;
+
+}
+
+.plan {
+  flex: 1;
+}
+
+.plan-pro {
+  flex: 1.2;
+}
+
+
+body{
+  background-color: #f8fafc;
+  color: #1f2937;
+}:root {
+  --primary-color: #1f2937;
+}
+
+button {
+  background-color: blue;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+}
+button:hover {
+  background-color: var(--primary-color);
+}
+
+.site-header{
+
+  position: sticky;
+  top: 0;
+  color: #f8fafc;
+  z-index: 10;
+}
+
+.container{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  padding: 0 1rem;
+  margin: 0 auto;
+  gap: 1rem;
+  justify-content: space-between; /* justify-content controla la distribucion de manera horizontal */
+
+}
+
+.header-inner {
+
+  
+  gap: 1rem;
+
+  padding: 0.9rem 0;
+}
+
+
+
+.nav-list{
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+
+}
+
+.nav-link{
+  color: #f8fafc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  color: beige;
+}
+
+.logo{
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+
+
+/* Media Queries*/
+
+@media (max-width: 600px) {
+  .boxsection {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .container{
+    width: 100%;
+    display: flex;
+   flex-wrap: wrap
+  }
+}

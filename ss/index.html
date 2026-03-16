@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./colors/style.css">
+        <title>Document</title>
+    </head>
+</html>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="#inicio">FocusFlow</a>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Inicio</a></li>
+        <li><a class="nav-link" href="./pags/funciones.html">Funciones</a></li>
+        <li><a class="nav-link" href="./pags/precios.html">Planes</a></li>
+        <li><a class="nav-link" href="./pags/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-primary" href="#contacto">Probar gratis</a>
+  </div>
+</header>
+<body>
+   
+    <main>
+        <head>    <p>Organizá tus tareas, eliminá distracciones y alcanzá tus objetivos más rápido.</p></head>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
+        <section >
+        <h2>Enfocate mejor en 7 días con FocusFlow</h2>
+          <p>Planes accesibles + acompañamiento paso a paso. Armamos tu rutina de foco según tu día y medís tu progreso con estadísticas claras.</p>
+        <button>prueba gratuita</button>
+        <a href="/pags/precios.html">ver planes</a>
+        <ul>
+            <li>Planificación inteligente diaria
+                <br>
+                <p>Organizá tus tareas automáticamente según prioridad y tiempo disponible.</p>
+            </li>
+            <li>Modo concentración profunda
+                <br>
+                <p>Bloqueá distracciones y trabajá en sesiones enfocadas que maximizan tu rendimiento.</p>
+            </li>
+            <li>Métricas de progreso en tiempo real
+                <br>
+                <p>Visualizá tu productividad semanal y ajustá tus hábitos con datos claros.</p>
+            </li>
+        </ul>
+        </section>
+    <section class="boxsection">
+        <article class="plan">
+            <span class="badge">Más popular</span>
+            <h3>Premium</h3>
+            <p class="price">$9<span>/mes</span></p>
+            <ul>
+                <li>3 proyectos activos</li>
+                <li>Sesiones ilimitadas</li>
+                <li>Estadísticas básicas</li>
+            </ul>
+            <button class="select-plan" data-plan="Premium" data-price="$9/mes">Elegir plan</button>
+            <a class="btn btn-primary">Empezar gratis</a>
+        </article>
+
+        <article class="plan">
+            <h3>Pro</h3>
+            <p class="price">$6<span>/mes</span></p>
+            <ul>
+                <li>3 proyectos activos</li>
+                <li>Sesiones ilimitadas</li>
+                <li>Estadísticas básicas</li>
+            </ul>
+            <button class="select-plan" data-plan="Pro" data-price="$6/mes">Elegir plan</button>
+            <a class="btn btn-primary">Empezar gratis</a>
+        </article>
+        <article class="plan">
+            <h3>Básico</h3>
+            <p class="price">$3<span>/mes</span></p>
+            <ul>
+                <li>3 proyectos activos</li>
+                <li>Sesiones ilimitadas</li>
+                <li>Estadísticas básicas</li>
+            </ul>
+            <button class="select-plan" data-plan="Basico" data-price="$3/mes">Elegir plan</button>
+            <a class="btn btn-primary">Empezar gratis</a>
+
+        </article>
+    </section>
+    <div id="plan-summary">
+        <p>Aún no seleccionaste ningún plan.</p>
+    </div>
+    </main>
+
+    
+    <footer>
+        <p>&copy; 2024 My Website</p>
+        <p>redes: <a href="https://www.instagram.com/">ig</a></p>
+    </footer>
+
+    <form action=""></form>
+
+    <script>
+        const savedPlan = localStorage.getItem("plan");
+        const buttons = document.querySelectorAll(".select-plan");
+        const summary = document.getElementById("plan-summary");
+
+        buttons.forEach(button => {
+            button.addEventListener("click", () => {
+
+            const plan = button.dataset.plan;
+            const price = button.dataset.price;
+
+            localStorage.setItem("plan", plan);
+
+            summary.innerHTML = `Elegiste el plan <strong>${plan}</strong> por ${price}`;
+
+        });
+        if(savedPlan){
+            summary.innerHTML = `Tu plan actual es <strong>${savedPlan}</strong>`;
+        }   
+        });
+    </script>
+</body>
+
+    
+
+</html>
